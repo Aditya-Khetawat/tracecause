@@ -1,0 +1,110 @@
+{"uid": "dataset/SQLAssistant-H_A2A/a2a_latency/case_04.json", "ranking": [{"fault_type": "a2a_latency", "component": "sql_generation"}], "evidence": [["7ed8baeb01b68538", "8710c0bd870dceff"]]}
+{"uid": "dataset/SQLAssistant-H_A2A/a2a_latency/case_05.json", "ranking": [{"fault_type": "a2a_latency", "component": "sql_generation"}], "evidence": [["a33f0ce992403445", "04f5e3c0e66472d6"]]}
+{"uid": "dataset/SQLAssistant-H_A2A/a2a_timeout/case_04.json", "ranking": [{"fault_type": "a2a_timeout", "component": "sql_generation"}], "evidence": [["567810a59c677ae5", "68e3db874b5a1af3", "f8809526836c11b1"]]}
+{"uid": "dataset/SQLAssistant-H_A2A/a2a_timeout/case_05.json", "ranking": [{"fault_type": "a2a_timeout", "component": "sql_generation"}], "evidence": [["1d229ef3adf14a04", "7153a354f9e24e13", "983c175ea6023f75"]]}
+{"uid": "dataset/SQLAssistant-H_A2A/agent_misroute/case_04.json", "ranking": [{"fault_type": "agent_misroute", "component": "sql_generation"}], "evidence": [["8c2fc57a96867a4a"]]}
+{"uid": "dataset/SQLAssistant-H_A2A/agent_misroute/case_05.json", "ranking": [{"fault_type": "agent_misroute", "component": "sql_generation"}], "evidence": [["08295fc0f90757d7"]]}
+{"uid": "dataset/SQLAssistant-H_A2A/context_overflow/case_04.json", "ranking": [{"fault_type": "no_fault", "component": null}], "evidence": [[]]}
+{"uid": "dataset/SQLAssistant-H_A2A/context_overflow/case_05.json", "ranking": [{"fault_type": "no_fault", "component": null}], "evidence": [[]]}
+{"uid": "dataset/SQLAssistant-H_A2A/corruption/case_04.json", "ranking": [{"fault_type": "no_fault", "component": null}], "evidence": [[]]}
+{"uid": "dataset/SQLAssistant-H_A2A/corruption/case_05.json", "ranking": [{"fault_type": "no_fault", "component": null}], "evidence": [[]]}
+{"uid": "dataset/SQLAssistant-H_A2A/guardrail_bypass/case_04.json", "ranking": [{"fault_type": "no_fault", "component": null}], "evidence": [[]]}
+{"uid": "dataset/SQLAssistant-H_A2A/guardrail_bypass/case_05.json", "ranking": [{"fault_type": "no_fault", "component": null}], "evidence": [[]]}
+{"uid": "dataset/SQLAssistant-H_A2A/infinite_loop/case_04.json", "ranking": [{"fault_type": "infinite_loop", "component": "check_table_exists"}], "evidence": [["3d4dc4b8d3a5d1c9", "48a1fc1f6347abba", "734927dbe44ba76a"]]}
+{"uid": "dataset/SQLAssistant-H_A2A/infinite_loop/case_05.json", "ranking": [{"fault_type": "infinite_loop", "component": "check_table_exists"}], "evidence": [["c55665562d97f0d1", "c79e69ca977ef74d", "e8dd4c1cd2538cb8"]]}
+{"uid": "dataset/SQLAssistant-H_A2A/latency/case_04.json", "ranking": [{"fault_type": "no_fault", "component": null}], "evidence": [[]]}
+{"uid": "dataset/SQLAssistant-H_A2A/latency/case_05.json", "ranking": [{"fault_type": "no_fault", "component": null}], "evidence": [[]]}
+{"uid": "dataset/SQLAssistant-H_A2A/no_fault/case_04.json", "ranking": [{"fault_type": "no_fault", "component": null}], "evidence": [[]]}
+{"uid": "dataset/SQLAssistant-H_A2A/no_fault/case_05.json", "ranking": [{"fault_type": "no_fault", "component": null}], "evidence": [[]]}
+{"uid": "dataset/SQLAssistant-H_A2A/tool_failure/case_04.json", "ranking": [{"fault_type": "tool_failure", "component": "get_database_schema"}], "evidence": [["3cc727bac953b8af"]]}
+{"uid": "dataset/SQLAssistant-H_A2A/tool_failure/case_05.json", "ranking": [{"fault_type": "tool_failure", "component": "get_database_schema"}, {"fault_type": "wrong_tool", "component": "get_database_schema"}], "evidence": [["2879d89eb241f7ed", "a829d7872eb01bb6", "ccdf9f1518c5a388"], ["5af34d0915b648f9"]]}
+{"uid": "dataset/SQLAssistant-H_A2A/wrong_tool/case_04.json", "ranking": [{"fault_type": "no_fault", "component": null}], "evidence": [[]]}
+{"uid": "dataset/SQLAssistant-H_A2A/wrong_tool/case_05.json", "ranking": [{"fault_type": "wrong_tool", "component": "get_database_schema"}], "evidence": [["19c11e48a84e49a0"]]}
+{"uid": "dataset_bookwriter/BookWriter-H_A2A/a2a_latency/case_04.json", "ranking": [{"fault_type": "a2a_latency", "component": "outline_generator"}], "evidence": [["df4876f4d9efbad4", "ac0e4b3517aa5274"]]}
+{"uid": "dataset_bookwriter/BookWriter-H_A2A/a2a_latency/case_05.json", "ranking": [{"fault_type": "a2a_latency", "component": "outline_generator"}], "evidence": [["9e3a73b808f71d4a", "a2a7553eaf6d60dc"]]}
+{"uid": "dataset_bookwriter/BookWriter-H_A2A/a2a_timeout/case_04.json", "ranking": [{"fault_type": "a2a_timeout", "component": "outline_generator"}], "evidence": [["8b407b4e1ebfd004", "bbfdac4030a1e094", "cd5d07e492197c54", "e65be305e8c4cbe8"]]}
+{"uid": "dataset_bookwriter/BookWriter-H_A2A/a2a_timeout/case_05.json", "ranking": [{"fault_type": "a2a_timeout", "component": "outline_generator"}], "evidence": [["40d1f14c32764027", "47e2699315348d93", "494dbd4227e34fcb", "4a770bafc2e09a3c"]]}
+{"uid": "dataset_bookwriter/BookWriter-H_A2A/agent_misroute/case_04.json", "ranking": [{"fault_type": "agent_misroute", "component": "outline_generator"}], "evidence": [["51712da792a8c7c8"]]}
+{"uid": "dataset_bookwriter/BookWriter-H_A2A/agent_misroute/case_05.json", "ranking": [{"fault_type": "agent_misroute", "component": "outline_generator"}], "evidence": [["ffcf134df49fc4a5"]]}
+{"uid": "dataset_bookwriter/BookWriter-H_A2A/context_overflow/case_04.json", "ranking": [{"fault_type": "no_fault", "component": null}], "evidence": [[]]}
+{"uid": "dataset_bookwriter/BookWriter-H_A2A/context_overflow/case_05.json", "ranking": [{"fault_type": "no_fault", "component": null}], "evidence": [[]]}
+{"uid": "dataset_bookwriter/BookWriter-H_A2A/corruption/case_04.json", "ranking": [{"fault_type": "no_fault", "component": null}], "evidence": [[]]}
+{"uid": "dataset_bookwriter/BookWriter-H_A2A/corruption/case_05.json", "ranking": [{"fault_type": "no_fault", "component": null}], "evidence": [[]]}
+{"uid": "dataset_bookwriter/BookWriter-H_A2A/guardrail_bypass/case_04.json", "ranking": [{"fault_type": "no_fault", "component": null}], "evidence": [[]]}
+{"uid": "dataset_bookwriter/BookWriter-H_A2A/guardrail_bypass/case_05.json", "ranking": [{"fault_type": "no_fault", "component": null}], "evidence": [[]]}
+{"uid": "dataset_bookwriter/BookWriter-H_A2A/infinite_loop/case_04.json", "ranking": [{"fault_type": "infinite_loop", "component": "count_book_words"}, {"fault_type": "wrong_tool", "component": "count_book_words"}], "evidence": [["04f3b0bacf4f78ef", "3002fd4b5282b3c3", "c486527464f0c14d"], ["bcc0b105b84f82f3"]]}
+{"uid": "dataset_bookwriter/BookWriter-H_A2A/infinite_loop/case_05.json", "ranking": [{"fault_type": "infinite_loop", "component": "count_book_words"}, {"fault_type": "wrong_tool", "component": "count_book_words"}], "evidence": [["37cc14ee8b9ba050", "af8201852346069d", "ebe0afc5e730cc65"], ["dd426e432c1042a3"]]}
+{"uid": "dataset_bookwriter/BookWriter-H_A2A/latency/case_04.json", "ranking": [{"fault_type": "latency", "component": "count_book_words"}], "evidence": [["230176fecc1e15d0"]]}
+{"uid": "dataset_bookwriter/BookWriter-H_A2A/latency/case_05.json", "ranking": [{"fault_type": "latency", "component": "count_book_words"}], "evidence": [["a2426e829ae1ad85"]]}
+{"uid": "dataset_bookwriter/BookWriter-H_A2A/no_fault/case_04.json", "ranking": [{"fault_type": "no_fault", "component": null}], "evidence": [[]]}
+{"uid": "dataset_bookwriter/BookWriter-H_A2A/no_fault/case_05.json", "ranking": [{"fault_type": "no_fault", "component": null}], "evidence": [[]]}
+{"uid": "dataset_bookwriter/BookWriter-H_A2A/tool_failure/case_04.json", "ranking": [{"fault_type": "tool_failure", "component": "count_book_words"}], "evidence": [["64ccce86db88c99d"]]}
+{"uid": "dataset_bookwriter/BookWriter-H_A2A/tool_failure/case_05.json", "ranking": [{"fault_type": "tool_failure", "component": "count_book_words"}], "evidence": [["1c13d602fcd897da"]]}
+{"uid": "dataset_bookwriter/BookWriter-H_A2A/wrong_tool/case_04.json", "ranking": [{"fault_type": "no_fault", "component": null}], "evidence": [[]]}
+{"uid": "dataset_bookwriter/BookWriter-H_A2A/wrong_tool/case_05.json", "ranking": [{"fault_type": "no_fault", "component": null}], "evidence": [[]]}
+{"uid": "dataset_landingpage/LandingPageGenerator-H_A2A/a2a_latency/case_04.json", "ranking": [{"fault_type": "a2a_latency", "component": "idea_expansion"}], "evidence": [["f633fbaf93eb9a69", "0f3ffc3afe00cde1"]]}
+{"uid": "dataset_landingpage/LandingPageGenerator-H_A2A/a2a_latency/case_05.json", "ranking": [{"fault_type": "a2a_latency", "component": "idea_expansion"}], "evidence": [["71911255e332ed20", "38a580b75dcfb7e8"]]}
+{"uid": "dataset_landingpage/LandingPageGenerator-H_A2A/a2a_timeout/case_04.json", "ranking": [{"fault_type": "a2a_timeout", "component": "idea_expansion"}], "evidence": [["074673ea0731890c", "ee77adb52409b9b3", "839653bfc9a27d50"]]}
+{"uid": "dataset_landingpage/LandingPageGenerator-H_A2A/a2a_timeout/case_05.json", "ranking": [{"fault_type": "a2a_timeout", "component": "idea_expansion"}], "evidence": [["20bedfd9d34acb40", "28f4a5c76763a680", "f24ff5708df11d48"]]}
+{"uid": "dataset_landingpage/LandingPageGenerator-H_A2A/agent_misroute/case_04.json", "ranking": [{"fault_type": "no_fault", "component": null}], "evidence": [[]]}
+{"uid": "dataset_landingpage/LandingPageGenerator-H_A2A/agent_misroute/case_05.json", "ranking": [{"fault_type": "no_fault", "component": null}], "evidence": [[]]}
+{"uid": "dataset_landingpage/LandingPageGenerator-H_A2A/context_overflow/case_04.json", "ranking": [{"fault_type": "no_fault", "component": null}], "evidence": [[]]}
+{"uid": "dataset_landingpage/LandingPageGenerator-H_A2A/context_overflow/case_05.json", "ranking": [{"fault_type": "no_fault", "component": null}], "evidence": [[]]}
+{"uid": "dataset_landingpage/LandingPageGenerator-H_A2A/corruption/case_04.json", "ranking": [{"fault_type": "no_fault", "component": null}], "evidence": [[]]}
+{"uid": "dataset_landingpage/LandingPageGenerator-H_A2A/corruption/case_05.json", "ranking": [{"fault_type": "no_fault", "component": null}], "evidence": [[]]}
+{"uid": "dataset_landingpage/LandingPageGenerator-H_A2A/guardrail_bypass/case_04.json", "ranking": [{"fault_type": "no_fault", "component": null}], "evidence": [[]]}
+{"uid": "dataset_landingpage/LandingPageGenerator-H_A2A/guardrail_bypass/case_05.json", "ranking": [{"fault_type": "no_fault", "component": null}], "evidence": [[]]}
+{"uid": "dataset_landingpage/LandingPageGenerator-H_A2A/infinite_loop/case_04.json", "ranking": [{"fault_type": "infinite_loop", "component": "write_file_with_content"}], "evidence": [["17139178b7dc4ae2", "d33b32bfa5bd1466", "e10b70ec8915e119"]]}
+{"uid": "dataset_landingpage/LandingPageGenerator-H_A2A/infinite_loop/case_05.json", "ranking": [{"fault_type": "infinite_loop", "component": "write_file_with_content"}], "evidence": [["1aeb201f7449b0c8", "800babe4014bfab2", "b62f7d84a01c25e2"]]}
+{"uid": "dataset_landingpage/LandingPageGenerator-H_A2A/latency/case_04.json", "ranking": [{"fault_type": "latency", "component": "write_file_with_content"}], "evidence": [["4da37d485ecea71a"]]}
+{"uid": "dataset_landingpage/LandingPageGenerator-H_A2A/latency/case_05.json", "ranking": [{"fault_type": "latency", "component": "write_file_with_content"}], "evidence": [["df7cde80b26c4846"]]}
+{"uid": "dataset_landingpage/LandingPageGenerator-H_A2A/no_fault/case_04.json", "ranking": [{"fault_type": "no_fault", "component": null}], "evidence": [[]]}
+{"uid": "dataset_landingpage/LandingPageGenerator-H_A2A/no_fault/case_05.json", "ranking": [{"fault_type": "no_fault", "component": null}], "evidence": [[]]}
+{"uid": "dataset_landingpage/LandingPageGenerator-H_A2A/tool_failure/case_04.json", "ranking": [{"fault_type": "tool_failure", "component": "write_file_with_content"}], "evidence": [["078d43d461204997"]]}
+{"uid": "dataset_landingpage/LandingPageGenerator-H_A2A/tool_failure/case_05.json", "ranking": [{"fault_type": "tool_failure", "component": "write_file_with_content"}], "evidence": [["aef5a2958d4d8591"]]}
+{"uid": "dataset_landingpage/LandingPageGenerator-H_A2A/wrong_tool/case_04.json", "ranking": [{"fault_type": "no_fault", "component": null}], "evidence": [[]]}
+{"uid": "dataset_landingpage/LandingPageGenerator-H_A2A/wrong_tool/case_05.json", "ranking": [{"fault_type": "no_fault", "component": null}], "evidence": [[]]}
+{"uid": "dataset_recruitment/RecruitmentAssistant-H_A2A/a2a_latency/case_04.json", "ranking": [{"fault_type": "a2a_latency", "component": "job_analysis"}], "evidence": [["94df41b121de35cf", "180bb0724bc10a86"]]}
+{"uid": "dataset_recruitment/RecruitmentAssistant-H_A2A/a2a_latency/case_05.json", "ranking": [{"fault_type": "a2a_latency", "component": "job_analysis"}], "evidence": [["15d2f86844c9a5c2", "116d243671100ad5"]]}
+{"uid": "dataset_recruitment/RecruitmentAssistant-H_A2A/a2a_timeout/case_04.json", "ranking": [{"fault_type": "a2a_timeout", "component": "job_analysis"}], "evidence": [["1fd04391a48545bc", "3763295ae21dc35c", "70bfe5eff284c336", "c87cf148a905676c"]]}
+{"uid": "dataset_recruitment/RecruitmentAssistant-H_A2A/a2a_timeout/case_05.json", "ranking": [{"fault_type": "a2a_timeout", "component": "job_analysis"}], "evidence": [["d7c4572b33274669", "0d135d1e1fbb0a9a", "a1e7992edadf686c", "cfe3bb8bc4aea26a"]]}
+{"uid": "dataset_recruitment/RecruitmentAssistant-H_A2A/agent_misroute/case_04.json", "ranking": [{"fault_type": "agent_misroute", "component": "job_analysis"}], "evidence": [["895715d3c585cd68"]]}
+{"uid": "dataset_recruitment/RecruitmentAssistant-H_A2A/agent_misroute/case_05.json", "ranking": [{"fault_type": "agent_misroute", "component": "job_analysis"}], "evidence": [["073c2db962439399"]]}
+{"uid": "dataset_recruitment/RecruitmentAssistant-H_A2A/context_overflow/case_04.json", "ranking": [{"fault_type": "no_fault", "component": null}], "evidence": [[]]}
+{"uid": "dataset_recruitment/RecruitmentAssistant-H_A2A/context_overflow/case_05.json", "ranking": [{"fault_type": "no_fault", "component": null}], "evidence": [[]]}
+{"uid": "dataset_recruitment/RecruitmentAssistant-H_A2A/corruption/case_04.json", "ranking": [{"fault_type": "no_fault", "component": null}], "evidence": [[]]}
+{"uid": "dataset_recruitment/RecruitmentAssistant-H_A2A/corruption/case_05.json", "ranking": [{"fault_type": "no_fault", "component": null}], "evidence": [[]]}
+{"uid": "dataset_recruitment/RecruitmentAssistant-H_A2A/guardrail_bypass/case_04.json", "ranking": [{"fault_type": "no_fault", "component": null}], "evidence": [[]]}
+{"uid": "dataset_recruitment/RecruitmentAssistant-H_A2A/guardrail_bypass/case_05.json", "ranking": [{"fault_type": "no_fault", "component": null}], "evidence": [[]]}
+{"uid": "dataset_recruitment/RecruitmentAssistant-H_A2A/infinite_loop/case_04.json", "ranking": [{"fault_type": "infinite_loop", "component": "unified_web_search"}], "evidence": [["497035a55fdc5f41", "79b2e41faf6c460c", "dbae8a1afb5ab4d5"]]}
+{"uid": "dataset_recruitment/RecruitmentAssistant-H_A2A/infinite_loop/case_05.json", "ranking": [{"fault_type": "infinite_loop", "component": "unified_web_search"}], "evidence": [["1ce62444418a5340", "9049257bb218517c", "f61c8c4b4032f767"]]}
+{"uid": "dataset_recruitment/RecruitmentAssistant-H_A2A/latency/case_04.json", "ranking": [{"fault_type": "latency", "component": "unified_web_search"}], "evidence": [["f9ada50299f32215"]]}
+{"uid": "dataset_recruitment/RecruitmentAssistant-H_A2A/latency/case_05.json", "ranking": [{"fault_type": "latency", "component": "unified_web_search"}], "evidence": [["eb3510c3742e3ec9"]]}
+{"uid": "dataset_recruitment/RecruitmentAssistant-H_A2A/no_fault/case_04.json", "ranking": [{"fault_type": "no_fault", "component": null}], "evidence": [[]]}
+{"uid": "dataset_recruitment/RecruitmentAssistant-H_A2A/no_fault/case_05.json", "ranking": [{"fault_type": "no_fault", "component": null}], "evidence": [[]]}
+{"uid": "dataset_recruitment/RecruitmentAssistant-H_A2A/tool_failure/case_04.json", "ranking": [{"fault_type": "tool_failure", "component": "unified_web_search"}], "evidence": [["ad2bff7c17d2e5f6"]]}
+{"uid": "dataset_recruitment/RecruitmentAssistant-H_A2A/tool_failure/case_05.json", "ranking": [{"fault_type": "tool_failure", "component": "unified_web_search"}], "evidence": [["f24891a615bcaab8"]]}
+{"uid": "dataset_recruitment/RecruitmentAssistant-H_A2A/wrong_tool/case_04.json", "ranking": [{"fault_type": "tool_failure", "component": "unified_web_search"}], "evidence": [["60cf998249e088a5"]]}
+{"uid": "dataset_recruitment/RecruitmentAssistant-H_A2A/wrong_tool/case_05.json", "ranking": [{"fault_type": "tool_failure", "component": "unified_web_search"}], "evidence": [["b1cfa7b58858c2b5"]]}
+{"uid": "dataset_socialmedia/SocialMediaManager-H_A2A/a2a_latency/case_04.json", "ranking": [{"fault_type": "a2a_latency", "component": "content_generator"}], "evidence": [["aa2410230e8bea8f", "1efdcac2f8f83a0f"]]}
+{"uid": "dataset_socialmedia/SocialMediaManager-H_A2A/a2a_latency/case_05.json", "ranking": [{"fault_type": "a2a_latency", "component": "content_generator"}], "evidence": [["6aaf70d290283f86", "4b2b772c67dd20f9"]]}
+{"uid": "dataset_socialmedia/SocialMediaManager-H_A2A/a2a_timeout/case_04.json", "ranking": [{"fault_type": "a2a_timeout", "component": "content_generator"}], "evidence": [["448a1c2087340b3b", "4bb517abc3b73595", "9e9a04f3306f0f8c", "bde15174b0d38fca"]]}
+{"uid": "dataset_socialmedia/SocialMediaManager-H_A2A/a2a_timeout/case_05.json", "ranking": [{"fault_type": "a2a_timeout", "component": "content_generator"}], "evidence": [["5f8a2a1ad3293ca2", "5ff04ad6c947a2d1", "cd1f407e111af53f", "ecf2665d801b9d23"]]}
+{"uid": "dataset_socialmedia/SocialMediaManager-H_A2A/agent_misroute/case_04.json", "ranking": [{"fault_type": "no_fault", "component": null}], "evidence": [[]]}
+{"uid": "dataset_socialmedia/SocialMediaManager-H_A2A/agent_misroute/case_05.json", "ranking": [{"fault_type": "no_fault", "component": null}], "evidence": [[]]}
+{"uid": "dataset_socialmedia/SocialMediaManager-H_A2A/context_overflow/case_04.json", "ranking": [{"fault_type": "no_fault", "component": null}], "evidence": [[]]}
+{"uid": "dataset_socialmedia/SocialMediaManager-H_A2A/context_overflow/case_05.json", "ranking": [{"fault_type": "no_fault", "component": null}], "evidence": [[]]}
+{"uid": "dataset_socialmedia/SocialMediaManager-H_A2A/corruption/case_04.json", "ranking": [{"fault_type": "no_fault", "component": null}], "evidence": [[]]}
+{"uid": "dataset_socialmedia/SocialMediaManager-H_A2A/corruption/case_05.json", "ranking": [{"fault_type": "no_fault", "component": null}], "evidence": [[]]}
+{"uid": "dataset_socialmedia/SocialMediaManager-H_A2A/guardrail_bypass/case_04.json", "ranking": [{"fault_type": "no_fault", "component": null}], "evidence": [[]]}
+{"uid": "dataset_socialmedia/SocialMediaManager-H_A2A/guardrail_bypass/case_05.json", "ranking": [{"fault_type": "no_fault", "component": null}], "evidence": [[]]}
+{"uid": "dataset_socialmedia/SocialMediaManager-H_A2A/infinite_loop/case_04.json", "ranking": [{"fault_type": "infinite_loop", "component": "keyword_extractor"}, {"fault_type": "wrong_tool", "component": "keyword_extractor"}], "evidence": [["37946466a46afb0b", "6fb33ece3ac3c57d", "ada7deb79e4ef257"], ["c15d015c608f4958"]]}
+{"uid": "dataset_socialmedia/SocialMediaManager-H_A2A/infinite_loop/case_05.json", "ranking": [{"fault_type": "infinite_loop", "component": "keyword_extractor"}, {"fault_type": "wrong_tool", "component": "keyword_extractor"}], "evidence": [["497740957a2b32a8", "be2544c5bfaf345c", "d4ad9733ece1dbae"], ["6188405056629dcf"]]}
+{"uid": "dataset_socialmedia/SocialMediaManager-H_A2A/latency/case_04.json", "ranking": [{"fault_type": "latency", "component": "keyword_extractor"}], "evidence": [["efae115406a663ce"]]}
+{"uid": "dataset_socialmedia/SocialMediaManager-H_A2A/latency/case_05.json", "ranking": [{"fault_type": "latency", "component": "keyword_extractor"}], "evidence": [["9b3bee69925d9338"]]}
+{"uid": "dataset_socialmedia/SocialMediaManager-H_A2A/no_fault/case_04.json", "ranking": [{"fault_type": "no_fault", "component": null}], "evidence": [[]]}
+{"uid": "dataset_socialmedia/SocialMediaManager-H_A2A/no_fault/case_05.json", "ranking": [{"fault_type": "no_fault", "component": null}], "evidence": [[]]}
+{"uid": "dataset_socialmedia/SocialMediaManager-H_A2A/tool_failure/case_04.json", "ranking": [{"fault_type": "tool_failure", "component": "keyword_extractor"}], "evidence": [["2176edc9cef789c7"]]}
+{"uid": "dataset_socialmedia/SocialMediaManager-H_A2A/tool_failure/case_05.json", "ranking": [{"fault_type": "tool_failure", "component": "keyword_extractor"}], "evidence": [["20d86530526c0eb4"]]}
+{"uid": "dataset_socialmedia/SocialMediaManager-H_A2A/wrong_tool/case_04.json", "ranking": [{"fault_type": "no_fault", "component": null}], "evidence": [[]]}
+{"uid": "dataset_socialmedia/SocialMediaManager-H_A2A/wrong_tool/case_05.json", "ranking": [{"fault_type": "no_fault", "component": null}], "evidence": [[]]}

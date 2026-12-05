@@ -1,0 +1,397 @@
+{
+ "split": "dev",
+ "n": 165,
+ "detectors_sha": "01b2884c5cd3",
+ "rules": {
+  "free": {
+   "n_faulty": 150,
+   "ac1": 0.54,
+   "ac3": 0.54,
+   "n_loc": 135,
+   "loc1": 0.6222222222222222,
+   "loc3": 0.6222222222222222,
+   "joint": 0.6,
+   "joint_ci": [
+    0.5185185185185185,
+    0.6814814814814815
+   ],
+   "ac1_ci": [
+    0.46,
+    0.62
+   ],
+   "no_fault_ok": "15/15",
+   "per_fault": {
+    "a2a_latency": {
+     "n": 15,
+     "ac1": 1.0,
+     "joint": 1.0
+    },
+    "a2a_timeout": {
+     "n": 15,
+     "ac1": 1.0,
+     "joint": 1.0
+    },
+    "agent_misroute": {
+     "n": 15,
+     "ac1": 0.6,
+     "joint": 0.6
+    },
+    "context_overflow": {
+     "n": 15,
+     "ac1": 0.0,
+     "joint": null
+    },
+    "corruption": {
+     "n": 15,
+     "ac1": 0.0,
+     "joint": 0.0
+    },
+    "guardrail_bypass": {
+     "n": 15,
+     "ac1": 0.0,
+     "joint": 0.0
+    },
+    "infinite_loop": {
+     "n": 15,
+     "ac1": 1.0,
+     "joint": 1.0
+    },
+    "latency": {
+     "n": 15,
+     "ac1": 0.8,
+     "joint": 0.8
+    },
+    "tool_failure": {
+     "n": 15,
+     "ac1": 1.0,
+     "joint": 1.0
+    },
+    "wrong_tool": {
+     "n": 15,
+     "ac1": 0.0,
+     "joint": 0.0
+    }
+   },
+   "per_app_joint": {
+    "BookWriter-H_A2A": 0.6666666666666666,
+    "LandingPageGenerator-H_A2A": 0.5555555555555556,
+    "RecruitmentAssistant-H_A2A": 0.6666666666666666,
+    "SQLAssistant-H_A2A": 0.5555555555555556,
+    "SocialMediaManager-H_A2A": 0.5555555555555556
+   }
+  },
+  "paired": {
+   "n_faulty": 150,
+   "ac1": 0.6533333333333333,
+   "ac3": 0.6533333333333333,
+   "n_loc": 135,
+   "loc1": 0.7333333333333333,
+   "loc3": 0.7333333333333333,
+   "joint": 0.7111111111111111,
+   "joint_ci": [
+    0.6370370370370371,
+    0.7851851851851852
+   ],
+   "ac1_ci": [
+    0.58,
+    0.7266666666666667
+   ],
+   "no_fault_ok": "15/15",
+   "per_fault": {
+    "a2a_latency": {
+     "n": 15,
+     "ac1": 1.0,
+     "joint": 1.0
+    },
+    "a2a_timeout": {
+     "n": 15,
+     "ac1": 1.0,
+     "joint": 1.0
+    },
+    "agent_misroute": {
+     "n": 15,
+     "ac1": 1.0,
+     "joint": 1.0
+    },
+    "context_overflow": {
+     "n": 15,
+     "ac1": 0.13333333333333333,
+     "joint": null
+    },
+    "corruption": {
+     "n": 15,
+     "ac1": 0.0,
+     "joint": 0.0
+    },
+    "guardrail_bypass": {
+     "n": 15,
+     "ac1": 0.0,
+     "joint": 0.0
+    },
+    "infinite_loop": {
+     "n": 15,
+     "ac1": 1.0,
+     "joint": 1.0
+    },
+    "latency": {
+     "n": 15,
+     "ac1": 0.8,
+     "joint": 0.8
+    },
+    "tool_failure": {
+     "n": 15,
+     "ac1": 1.0,
+     "joint": 1.0
+    },
+    "wrong_tool": {
+     "n": 15,
+     "ac1": 0.6,
+     "joint": 0.6
+    }
+   },
+   "per_app_joint": {
+    "BookWriter-H_A2A": 0.7777777777777778,
+    "LandingPageGenerator-H_A2A": 0.6666666666666666,
+    "RecruitmentAssistant-H_A2A": 0.6666666666666666,
+    "SQLAssistant-H_A2A": 0.6666666666666666,
+    "SocialMediaManager-H_A2A": 0.7777777777777778
+   }
+  }
+ },
+ "paper_llm_baselines": {
+  "deepseek_v4_pro": {
+   "n_faulty": 150,
+   "ac1": 0.2866666666666667,
+   "ac3": 0.3933333333333333,
+   "n_loc": 135,
+   "loc1": 0.3333333333333333,
+   "loc3": 0.4666666666666667,
+   "joint": 0.24444444444444444,
+   "joint_ci": [
+    0.17777777777777778,
+    0.31851851851851853
+   ],
+   "ac1_ci": [
+    0.22,
+    0.36
+   ],
+   "no_fault_ok": "5/15",
+   "per_fault": {
+    "a2a_latency": {
+     "n": 15,
+     "ac1": 0.06666666666666667,
+     "joint": 0.06666666666666667
+    },
+    "a2a_timeout": {
+     "n": 15,
+     "ac1": 1.0,
+     "joint": 0.9333333333333333
+    },
+    "agent_misroute": {
+     "n": 15,
+     "ac1": 0.26666666666666666,
+     "joint": 0.13333333333333333
+    },
+    "context_overflow": {
+     "n": 15,
+     "ac1": 0.0,
+     "joint": null
+    },
+    "corruption": {
+     "n": 15,
+     "ac1": 0.26666666666666666,
+     "joint": 0.06666666666666667
+    },
+    "guardrail_bypass": {
+     "n": 15,
+     "ac1": 0.0,
+     "joint": 0.0
+    },
+    "infinite_loop": {
+     "n": 15,
+     "ac1": 0.0,
+     "joint": 0.0
+    },
+    "latency": {
+     "n": 15,
+     "ac1": 0.4,
+     "joint": 0.2
+    },
+    "tool_failure": {
+     "n": 15,
+     "ac1": 0.8666666666666667,
+     "joint": 0.8
+    },
+    "wrong_tool": {
+     "n": 15,
+     "ac1": 0.0,
+     "joint": 0.0
+    }
+   },
+   "per_app_joint": {
+    "BookWriter-H_A2A": 0.2962962962962963,
+    "LandingPageGenerator-H_A2A": 0.25925925925925924,
+    "RecruitmentAssistant-H_A2A": 0.2222222222222222,
+    "SQLAssistant-H_A2A": 0.2222222222222222,
+    "SocialMediaManager-H_A2A": 0.2222222222222222
+   },
+   "n_scored": 165
+  },
+  "qwen3_14b": {
+   "n_faulty": 150,
+   "ac1": 0.16666666666666666,
+   "ac3": 0.35333333333333333,
+   "n_loc": 135,
+   "loc1": 0.28888888888888886,
+   "loc3": 0.45185185185185184,
+   "joint": 0.15555555555555556,
+   "joint_ci": [
+    0.0962962962962963,
+    0.21481481481481482
+   ],
+   "ac1_ci": [
+    0.10666666666666667,
+    0.22666666666666666
+   ],
+   "no_fault_ok": "7/15",
+   "per_fault": {
+    "a2a_latency": {
+     "n": 15,
+     "ac1": 0.2,
+     "joint": 0.06666666666666667
+    },
+    "a2a_timeout": {
+     "n": 15,
+     "ac1": 0.4666666666666667,
+     "joint": 0.4
+    },
+    "agent_misroute": {
+     "n": 15,
+     "ac1": 0.0,
+     "joint": 0.0
+    },
+    "context_overflow": {
+     "n": 15,
+     "ac1": 0.0,
+     "joint": null
+    },
+    "corruption": {
+     "n": 15,
+     "ac1": 0.0,
+     "joint": 0.0
+    },
+    "guardrail_bypass": {
+     "n": 15,
+     "ac1": 0.0,
+     "joint": 0.0
+    },
+    "infinite_loop": {
+     "n": 15,
+     "ac1": 0.0,
+     "joint": 0.0
+    },
+    "latency": {
+     "n": 15,
+     "ac1": 0.06666666666666667,
+     "joint": 0.06666666666666667
+    },
+    "tool_failure": {
+     "n": 15,
+     "ac1": 0.9333333333333333,
+     "joint": 0.8666666666666667
+    },
+    "wrong_tool": {
+     "n": 15,
+     "ac1": 0.0,
+     "joint": 0.0
+    }
+   },
+   "per_app_joint": {
+    "BookWriter-H_A2A": 0.14814814814814814,
+    "LandingPageGenerator-H_A2A": 0.2222222222222222,
+    "RecruitmentAssistant-H_A2A": 0.1111111111111111,
+    "SQLAssistant-H_A2A": 0.07407407407407407,
+    "SocialMediaManager-H_A2A": 0.2222222222222222
+   },
+   "n_scored": 165
+  },
+  "qwen3_5_9b": {
+   "n_faulty": 150,
+   "ac1": 0.18,
+   "ac3": 0.2866666666666667,
+   "n_loc": 135,
+   "loc1": 0.26666666666666666,
+   "loc3": 0.34074074074074073,
+   "joint": 0.15555555555555556,
+   "joint_ci": [
+    0.0962962962962963,
+    0.21481481481481482
+   ],
+   "ac1_ci": [
+    0.12,
+    0.24666666666666667
+   ],
+   "no_fault_ok": "4/15",
+   "per_fault": {
+    "a2a_latency": {
+     "n": 15,
+     "ac1": 0.2,
+     "joint": 0.0
+    },
+    "a2a_timeout": {
+     "n": 15,
+     "ac1": 0.5333333333333333,
+     "joint": 0.5333333333333333
+    },
+    "agent_misroute": {
+     "n": 15,
+     "ac1": 0.0,
+     "joint": 0.0
+    },
+    "context_overflow": {
+     "n": 15,
+     "ac1": 0.0,
+     "joint": null
+    },
+    "corruption": {
+     "n": 15,
+     "ac1": 0.0,
+     "joint": 0.0
+    },
+    "guardrail_bypass": {
+     "n": 15,
+     "ac1": 0.0,
+     "joint": 0.0
+    },
+    "infinite_loop": {
+     "n": 15,
+     "ac1": 0.13333333333333333,
+     "joint": 0.0
+    },
+    "latency": {
+     "n": 15,
+     "ac1": 0.06666666666666667,
+     "joint": 0.0
+    },
+    "tool_failure": {
+     "n": 15,
+     "ac1": 0.8666666666666667,
+     "joint": 0.8666666666666667
+    },
+    "wrong_tool": {
+     "n": 15,
+     "ac1": 0.0,
+     "joint": 0.0
+    }
+   },
+   "per_app_joint": {
+    "BookWriter-H_A2A": 0.2222222222222222,
+    "LandingPageGenerator-H_A2A": 0.1111111111111111,
+    "RecruitmentAssistant-H_A2A": 0.18518518518518517,
+    "SQLAssistant-H_A2A": 0.07407407407407407,
+    "SocialMediaManager-H_A2A": 0.18518518518518517
+   },
+   "n_scored": 165
+  }
+ }
+}
