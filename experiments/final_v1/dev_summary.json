@@ -1,7 +1,7 @@
 {
  "split": "dev",
  "n": 165,
- "detectors_sha": "01b2884c5cd3",
+ "detectors_sha": "72fc48186156",
  "rules": {
   "free": {
    "n_faulty": 150,

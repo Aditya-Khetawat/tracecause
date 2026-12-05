@@ -20,7 +20,8 @@ split = sys.argv[1]
 assert split in ("dev", "test")
 OUT = Path("experiments/final_v1")
 OUT.mkdir(parents=True, exist_ok=True)
-DET_HASH = hashlib.sha256(Path("tracecause/detectors.py").read_bytes()).hexdigest()[:12]
+# line endings normalised, so a Windows (CRLF) checkout and a Unix (LF) checkout hash the same
+DET_HASH = hashlib.sha256(Path("tracecause/detectors.py").read_bytes().replace(b"\r\n", b"\n")).hexdigest()[:12]
 frozen = OUT / "FROZEN_DETECTORS_SHA"
 if split == "test":
     assert frozen.exists() and frozen.read_text().strip() == DET_HASH, "detectors changed since freeze; refusing to touch test"

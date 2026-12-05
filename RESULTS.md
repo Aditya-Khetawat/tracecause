@@ -69,7 +69,7 @@ Honest limits
 
 # FINAL (rules-only), sealed test split, run once on 2026-12-04
 
-Detectors frozen at `tracecause/detectors.py` sha256 prefix `01b2884c5cd3` (`experiments/final_v1/FROZEN_DETECTORS_SHA`); the script refuses to run on test if the file changed. Frozen predictions: `experiments/final_v1/{dev,test}_{free,paired}.jsonl`; summaries: `*_summary.json`.
+Detectors frozen at `tracecause/detectors.py` sha256 prefix `72fc48186156`, hashed with line endings normalised to LF (`experiments/final_v1/FROZEN_DETECTORS_SHA`). The original freeze recorded `01b2884c5cd3`, the hash of the same file with Windows line endings; the detector code is byte-for-byte the same apart from line endings. The script refuses to run on test if the file changed. Frozen predictions: `experiments/final_v1/{dev,test}_{free,paired}.jsonl`; summaries: `*_summary.json`.
 Reproduce: `PYTHONPATH=. python experiments/final_run.py test` (no API keys, about 10 s).
 
 ## Headline (test, 110 cases; joint over the 90 with a location; 95% bootstrap CI)
