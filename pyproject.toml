@@ -1,0 +1,19 @@
+[project]
+name = "tracecause"
+version = "0.0.1"
+description = "Fault localization from agent telemetry (AgentChaosBench)"
+requires-python = ">=3.12"
+dependencies = ["pydantic>=2.6"]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["tracecause*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
